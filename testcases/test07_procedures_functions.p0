@@ -1,0 +1,61 @@
+PROGRAM ProcedureFunctionTest;
+VAR
+    result, a, b : INTEGER;
+
+PROCEDURE SimpleProc;
+BEGIN
+    result := 100
+END;
+
+PROCEDURE ProcWithParams(x, y : INTEGER);
+BEGIN
+    result := x + y
+END;
+
+PROCEDURE ProcWithVarParams(VAR x : INTEGER; y : INTEGER);
+BEGIN
+    x := x + y
+END;
+
+FUNCTION SimpleFunc : INTEGER;
+BEGIN
+    SimpleFunc := 42
+END;
+
+FUNCTION Add(a, b : INTEGER) : INTEGER;
+BEGIN
+    Add := a + b
+END;
+
+FUNCTION Multiply(x : INTEGER; y : INTEGER) : INTEGER;
+VAR
+    temp : INTEGER;
+BEGIN
+    temp := x * y;
+    Multiply := temp
+END;
+
+FUNCTION Recursive(n : INTEGER) : INTEGER;
+BEGIN
+    IF n <= 1 THEN
+        Recursive := 1
+    ELSE
+        Recursive := n * Recursive(n - 1)
+END;
+
+BEGIN
+    // Procedure calls
+    SimpleProc;
+    ProcWithParams(10, 20);
+    ProcWithVarParams(a, b);
+    
+    // Function calls
+    result := SimpleFunc;
+    result := Add(5, 10);
+    result := Multiply(3, 4);
+    result := Recursive(5);
+    
+    // Function calls in expressions
+    result := Add(10, 20) + Multiply(2, 3);
+    
+END

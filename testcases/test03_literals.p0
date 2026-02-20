@@ -1,0 +1,46 @@
+PROGRAM LiteralTest;
+VAR
+    i : INTEGER;
+    f : REAL;
+    s : STRING;
+    c : CHAR;
+    
+BEGIN
+    // Integer literals
+    i := 0;
+    i := 123;
+    i := 999999;
+    
+    // Hexadecimal literals (lowercase 0x only)
+    i := 0x0;
+    i := 0xF;
+    i := 0x1F;
+    i := 0xFF;
+    i := 0x1A2B;
+    i := 0xABCD;
+    i := 0xDEADBEEF;
+    
+    // Floating point literals
+    f := 0.0;
+    f := 3.14;
+    f := 0.5;
+    f := 123.456;
+    f := 0.001;
+    
+    // String literals
+    s := "Hello, World!";
+    s := "Pascal Zero";
+    s := "Numbers: 12345";
+    s := "Special chars: @#$";
+    s := "";
+    
+    // String concatenation
+    s := "Hello" "World";
+    s := "Part1" "Part2" "Part3";
+    
+    // Character literals (not supported, treated as strings)
+    c := 'A';
+    c := 'Z';
+    c := '0';
+    
+END

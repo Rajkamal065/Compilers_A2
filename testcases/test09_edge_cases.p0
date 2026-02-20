@@ -1,0 +1,61 @@
+PROGRAM EdgeCaseTest;
+VAR
+    x : INTEGER;
+    s : STRING;
+    
+BEGIN
+    // Operator spacing ambiguities
+    x := 10;
+    x := x<10;
+    x := x<=10;
+    x := x<>10;
+    x := x<=>10;
+    
+    // No spacing
+    x:=10+20-30*40/50;
+    
+    // Maximum spacing
+    x := 10 + 20 - 30 * 40 / 50 ;
+    
+    // Hex literals - various lengths
+    x := 0x0;
+    x := 0xF;
+    x := 0xFF;
+    x := 0xFFF;
+    x := 0xFFFF;
+    x := 0xFFFFF;
+    x := 0xFFFFFF;
+    x := 0xFFFFFFFF;
+    
+    // Mixed case in hex
+    x := 0xAbCd;
+    x := 0xDEADbeef;
+    
+    // String concatenation with spacing
+    s := "A""B";
+    s := "A" "B";
+    s := "A"  "B";
+    s := "A"   "B"   "C";
+    
+    // Empty string
+    s := "";
+    
+    // Long identifier name
+    this_is_a_very_long_identifier_name_with_underscores := 100;
+    
+    // Multiple pointer operators
+    x := @@@@x;
+    x := ^^^^x;
+    x := @^@^x;
+    
+    // Dots
+    x := 0.0;
+    x := 1.0;
+    x := 0.1;
+    
+    // Comment edges
+    x := 1; // comment
+    x := 2; (* comment *)
+    x := 3; { comment }
+    
+END

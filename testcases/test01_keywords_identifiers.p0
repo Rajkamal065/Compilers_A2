@@ -1,0 +1,36 @@
+program KeywordIdentifierTest;
+var
+    // Test case-insensitive keywords
+    x, y, z : INTEGER;
+    
+    // ANSI C keywords as identifiers (valid in Pascal Zero)
+    int, float, double, char, void : INTEGER;
+    auto, static, volatile, return : INTEGER;
+    
+    // Near-keyword identifiers
+    programmatic, beginner, ending, iff, whiley, forall : INTEGER;
+    
+BEGIN
+    // Mixed case keywords
+    If x = 10 tHeN
+        y := 20;
+        
+    wHiLe y > 0 Do
+        y := y - 1;
+        
+    For z := 1 To 10 dO
+        x := x + 1;
+        
+    // Using C keywords as identifiers
+    int := 100;
+    float := 200;
+    auto := 300;
+    static := 400;
+    void := 500;
+    
+    // Near-keywords
+    programmatic := 1;
+    iff := 2;
+    beginner := 3;
+    
+END

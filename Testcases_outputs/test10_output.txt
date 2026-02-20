@@ -1,0 +1,141 @@
+
+======================================================================================
+TOKEN                ID         LEXEME                    LINE   LENGTH   POSITION
+======================================================================================
+PROGRAM              278        PROGRAM                   1      7        1       
+IDENTIFIER           288        ErrorHandlingTest         1      17       2       
+SEMICOLON            59         ;                         1      1        3       
+VAR                  285        VAR                       2      3        1       
+IDENTIFIER           288        x                         3      1        1       
+COMMA                44         ,                         3      1        2       
+IDENTIFIER           288        y                         3      1        3       
+COLON                58         :                         3      1        4       
+IDENTIFIER           288        INTEGER                   3      7        5       
+SEMICOLON            59         ;                         3      1        6       
+IDENTIFIER           288        s                         4      1        1       
+COLON                58         :                         4      1        2       
+IDENTIFIER           288        STRING                    4      6        3       
+SEMICOLON            59         ;                         4      1        4       
+BEGIN                259        BEGIN                     6      5        1       
+IDENTIFIER           288        x                         8      1        1       
+ASSIGN               293        :=                        8      2        2       
+I_CONSTANT           289        10                        8      2        3       
+SEMICOLON            59         ;                         8      1        4       
+IDENTIFIER           288        y                         9      1        1       
+ASSIGN               293        :=                        9      2        2       
+I_CONSTANT           289        20                        9      2        3       
+SEMICOLON            59         ;                         9      1        4       
+IDENTIFIER           288        s                         10     1        1       
+ASSIGN               293        :=                        10     2        2       
+STRING_LITERAL       292        "Valid string"            10     14       3       
+SEMICOLON            59         ;                         10     1        4       
+IDENTIFIER           288        x                         13 Error at line 13, col 14: Unexpected character '$'
+    1        1       
+ASSIGN               293        :=                        13     2        2       
+I_CONSTANT           289        100                       13     3        3       
+I_CONSTANT           289        50                        13     2        4       
+SEMICOLON            59         ;                         13     1        5       
+IDENTIFIER           288        y                         14     1        1       
+ASSIGN               293        :=                        14     2        2Error at line 14, col 14: Unexpected character '#'
+Error at line 15, col 12: Unexpected character '%'
+       
+I_CONSTANT           289        200                       14     3        3       
+I_CONSTANT           289        30                        14     2        4       
+SEMICOLON            59         ;                         14     1        5       
+IDENTIFIER           288        x                         15     1        1       
+ASSIGN               293        :=                        15     2        2       
+IDENTIFIER           288        x                         15     1        3       
+IDENTIError at line 16, col 12: Unexpected character '&'
+FIER           288        y                         15     1        4       
+SEMICOLON            59         ;                         15     1        5       
+IDENTIFIER           288        x                         16     1        1       
+ASSIGN               293        :=                        16     2        2       
+IDENTIFIER           288        x                         16     1        3       
+IDENTIFIER           288        y                         16     1        4       
+SEMICOLON           Error at line 17, col 12: Unexpected character '|'
+ 59         ;                         16     1        5       
+IDENTIFIER           288        x                         17     1        1       
+ASSIGN               293        :=                        17     2        2       
+IDENTIFIER           288        x                         17     1        3       
+IDENTIFIER           288        y                         17     1        4       
+SEMICOLON            59         ;                         17     1        5       
+IDENTIFIER           288        x Error at line 18, col 10: Unexpected character '~'
+Error at line 19, col 10: Unexpected character '`'
+                        18     1        1       
+ASSIGN               293        :=                        18     2        2       
+IDENTIFIER           288        x                         18     1        3       
+SEMICOLON            59         ;                         18     1        4       
+IDENTIFIER           288        s                         19     1        1       
+ASSIGN               293        :=                        19     2        2       
+IDENTIFIER           288        Invalid         Error at line 19, col 18: Unexpected character '`'
+          19     7        3       
+SEMICOLON            59         ;                         19     1        4       
+IDENTIFIER           288        x                         22     1        1       
+ASSIGN               293        :=                        22     2        2       
+I_CONSTANT           289        0                         22     1        3       
+IDENTIFIER           288        X1F                       22     3        4       
+SEMICOLON            59         ;                         22     1        5       
+IDENTIFIER           288        x                         23     1        1       
+ASSIGN               293        :=                        23     2        2       
+I_CONSTANT           289        0                         23     1        3       
+IDENTIFIER           288        XFF                       23     3        4       
+SEMICOLON            59         ;                         23     1        5       
+IDENTIFIER           288        x                         26     1        1       
+ASSIGN               293        :=                        26     2        2       
+I_CONSTANT           289        0                         26     1        3       
+IDENTIFIER           288        xGHI                      26     4        4       
+SEMICOLON            59         ;                         26     1        5       
+IDENTIFIER           288        x                         27     1        1       
+ASSIGN               293        :=                        27     2        2       
+I_CONSTANT           289        0x1                       27     3        3       
+IDENTIFIER           288        Z5                        27     2        4       
+SEMICOLON            59         ;                         27     1        5       
+IDENTIFIER           288        x                         30     1        1       
+ASSIGN               293        :=                        30     2        2       
+I_CONSTANT           289        0                         30     1        3       
+IDENTIFIER           Error at line 33, col 10: Unexpected character '"'
+288        x                         30     1        4       
+SEMICOLON            59         ;                         30     1        5       
+IDENTIFIER           288        s                         33     1        1       
+ASSIGN               293        :=                        33     2        2       
+IDENTIFIER           288        This                      33     4        3       
+IDENTIFIER           288        string                    33     6        4       
+IDENTIFIER           288        nevError at line 34, col 10: Unexpected character '"'
+er                     33     5        5       
+IDENTIFIER           288        ends                      33     4        6       
+IDENTIFIER           288        s                         34     1        1       
+ASSIGN               293        :=                        34     2        2       
+IDENTIFIER           288        Missing                   34     7        3       
+IDENTIFIER           288        quote                     34     5        4       
+SEMICOLON            59         ;                         34     1        5       
+I_CONSTANT           289        1                         37     1        1       
+IDENTIFIER           288        variable                  37     8        2       
+ASSIGN               293        :=                        37     2        3       
+I_CONSTANT           289        100                       37     3        4       
+SEMICOLON            59         ;                         37     1        5       
+I_CONSTANT           289        99                        38     2        1       
+IDENTIFIER           288        bottles                   38     7        2       
+ASSIGN               293        :=                        38     2        3       
+I_CONSTANT           289        50                        38     2        4       
+SEMICOLON            59         ;                         38     1        5       
+IDENTIFIER           288        x                         41     1        1       
+EQUAL                61         =                         41     1        2       
+I_CONSTANT           289        10                        41     2        3       
+SEMICOLON            59         ;                         41     1        4       
+IDENTIFIER           288        x                         42     1        1       
+EQUAL                61         =                         42     1        2       
+EQUAL                61         =                         42     1        3       
+I_CONSTANT           289        20                        42     2        4       
+SEMICOLON            59         ;                         42     1        5       
+IDENTIFIER           288        x                         43     1        1       
+COLON                58         :                         43     1        2       
+ASSIGN               293        :=                        43     2        3       
+I_CONSTANT           289        30                        43     2        4       
+SEMICOLON            59         ;                         43     1        5       
+IDENTIFIER           2Error (line 51, col 1): Unterminated comment
+88        x                         46     1        1       
+ASSIGN               293        :=                        46     2        2       
+I_CONSTANT           289        999                       46     3        3       
+SEMICOLON            59         ;                         46     1        4       
+======================================================================================
+

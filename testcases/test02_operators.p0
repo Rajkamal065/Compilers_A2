@@ -1,0 +1,45 @@
+PROGRAM OperatorTest;
+VAR
+    a, b, c, result : INTEGER;
+    flag : BOOLEAN;
+    
+BEGIN
+    // Arithmetic operators
+    c := a + b;
+    c := a - b;
+    c := a * b;
+    c := a / b;
+    c := a DIV b;
+    c := a MOD b;
+    
+    // Comparison operators
+    flag := a < b;
+    flag := a <= b;
+    flag := a > b;
+    flag := a >= b;
+    flag := a = b;
+    flag := a <> b;
+    
+    // Three-way comparison (spaceship operator)
+    result := a <=> b;
+    result := a<=>b;
+    
+    // Logical operators
+    flag := a AND b;
+    flag := a OR b;
+    flag := NOT a;
+    
+    // Pointer operators
+    a := @b;
+    a := ^b;
+    a := @@b;
+    a := ^^b;
+    
+    // Assignment
+    a := 42;
+    
+    // No spacing
+    c:=a+b*c;
+    flag:=a<b;
+    
+END

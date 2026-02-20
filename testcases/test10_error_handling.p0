@@ -1,0 +1,50 @@
+PROGRAM ErrorHandlingTest;
+VAR
+    x, y : INTEGER;
+    s : STRING;
+    
+BEGIN
+    // Valid code for comparison
+    x := 10;
+    y := 20;
+    s := "Valid string";
+    
+    // Invalid characters (should generate errors)
+    x := 100 $ 50;
+    y := 200 # 30;
+    x := x % y;
+    x := x & y;
+    x := x | y;
+    x := ~x;
+    s := `Invalid`;
+    
+    // Uppercase hex prefix (invalid - only lowercase 0x allowed)
+    x := 0X1F;
+    x := 0XFF;
+    
+    // Invalid hex digits
+    x := 0xGHI;
+    x := 0x1Z5;
+    
+    // Incomplete hex
+    x := 0x;
+    
+    // Unterminated strings
+    s := "This string never ends
+    s := "Missing quote;
+    
+    // Invalid numbers starting identifiers
+    1variable := 100;
+    99bottles := 50;
+    
+    // Invalid assignment operators
+    x = 10;
+    x == 20;
+    x ::= 30;
+    
+    // Unterminated comment at end
+    x := 999;
+    (* This comment is never closed
+    y := 888;
+    
+END

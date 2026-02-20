@@ -1,0 +1,84 @@
+PROGRAM ComprehensiveTest;
+VAR
+    count, sum, i, j : INTEGER;
+    average, value : REAL;
+    message : STRING;
+    done : BOOLEAN;
+    data : ARRAY [1..100] OF INTEGER;
+    ptr : ^INTEGER;
+
+FUNCTION Factorial(n : INTEGER) : INTEGER;
+BEGIN
+    IF n <= 1 THEN
+        Factorial := 1
+    ELSE
+        Factorial := n * Factorial(n - 1)
+END;
+
+PROCEDURE BubbleSort(VAR arr : ARRAY OF INTEGER; size : INTEGER);
+VAR
+    i, j, temp : INTEGER;
+BEGIN
+    FOR i := 1 TO size - 1 DO
+        FOR j := 1 TO size - i DO
+            IF arr[j] > arr[j + 1] THEN
+                temp := arr[j];
+                arr[j] := arr[j + 1];
+                arr[j + 1] := temp
+END;
+
+BEGIN
+    // Initialize variables
+    count := 0;
+    sum := 0;
+    done := FALSE;
+    message := "Processing...";
+    
+    // Array initialization with hex values
+    data[1] := 0xFF;
+    data[2] := 0x100;
+    data[3] := 0xABCD;
+    
+    // Loop with complex logic
+    FOR i := 1 TO 10 DO
+        IF i MOD 2 = 0 THEN
+            sum := sum + i
+        ELSE
+            sum := sum - i;
+            
+    // Three-way comparison
+    CASE count <=> sum OF
+        -1: message := "Less";
+        0: message := "Equal";
+        1: message := "Greater"
+    END;
+    
+    // String operations
+    message := "Hello" " " "World";
+    
+    // Pointer operations
+    ptr := @count;
+    value := ^ptr;
+    
+    // Logical expressions
+    done := (count > 0) AND (sum > 0) OR NOT done;
+    
+    // Function call in expression
+    sum := Factorial(5) + Factorial(3);
+    
+    // Procedure call
+    BubbleSort(data, 10);
+    
+    // Complex nested structures
+    WHILE NOT done DO
+        FOR j := 1 TO count DO
+            IF data[j] > 0xFF THEN
+                REPEAT
+                    data[j] := data[j] DIV 2
+                UNTIL data[j] <= 0xFF;
+                
+    // Float calculations
+    average := sum / count;
+    average := 3.14159 * average;
+    
+END

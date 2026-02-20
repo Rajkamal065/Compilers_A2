@@ -1,0 +1,49 @@
+PROGRAM DeclarationTest;
+VAR
+    // Single variable declaration
+    x : INTEGER;
+    
+    // Multiple variables of same type
+    a, b, c : INTEGER;
+    
+    // Different types
+    count : INTEGER;
+    average : REAL;
+    name : STRING;
+    flag : BOOLEAN;
+    letter : CHAR;
+    
+    // Array declarations
+    numbers : ARRAY [1..10] OF INTEGER;
+    matrix : ARRAY [1..5, 1..5] OF REAL;
+    
+    // Pointer declarations
+    ptr : ^INTEGER;
+    strPtr : ^STRING;
+    
+    // Mixed declarations
+    i, j, k : INTEGER;
+    x1, y1, z1 : REAL;
+    s1, s2 : STRING;
+    
+BEGIN
+    // Variable usage
+    x := 100;
+    a := 1;
+    b := 2;
+    c := a + b;
+    
+    count := 0;
+    average := 3.14;
+    name := "Test";
+    flag := TRUE;
+    
+    // Array access
+    numbers[1] := 10;
+    matrix[2, 3] := 5.5;
+    
+    // Pointer operations
+    ptr := @x;
+    x := ^ptr;
+    
+END

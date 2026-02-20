@@ -1,0 +1,71 @@
+
+======================================================================================
+TOKEN                ID         LEXEME                    LINE   LENGTH   POSITION
+======================================================================================
+PROGRAM              278        PROGRAM                   1      7        1       
+IDENTIFIER           288        CommentTest               1      11       2       
+SEMICOLON            59         ;                         1      1        3       
+VAR                  285        VAR                       2      3        1       
+IDENTIFIER           288        x                         3      1        1       
+COMMA                44         ,                         3      1        2       
+IDENTIFIER           288        y                         3      1        3       
+COLON                58         :                         3      1        4       
+IDENTIFIER           288        INTEGER                   3      7        5       
+SEMICOLON            59         ;                         3      1        6       
+BEGIN                259        BEGIN                     5      5        1       
+IDENTIFIER           288        x                         7      1        1       
+ASSIGN               293        :=                        7      2        2       
+I_CONSTANT           289        10                        7      2        3       
+SEMICOLON            59         ;                         7      1        4       
+IDENTIFIER           288        y                         10     1        1       
+ASSIGN               293        :=                        10     2        2       
+I_CONSTANT           289        20                        10     2        3       
+SEMICOLON            59         ;                         10     1        4       
+IDENTIFIER           288        x                         13     1        1       
+ASSIGN               293        :=                        13     2        2       
+IDENTIFIER           288        x              Error at line 15, col 5: Unexpected character '{'
+           13     1        3       
+PLUS                 43         +                         13     1        4       
+IDENTIFIER           288        y                         13     1        5       
+SEMICOLON            59         ;                         13     1        6       
+IDENTIFIER           288        Block                     15     5        1       
+IDENTIFIER           288        comment                   15     7        2       
+IDENTIFIER           288        style                     15 Error at line 15, col 29: Unexpected character '}'
+    5        3       
+I_CONSTANT           289        2                         15     1        4       
+IDENTIFIER           288        y                         16     1        1       
+ASSIGN               293        :=                        16     2        2       
+IDENTIFIER           288        y                         16     1        3       
+STAR                 42         *                         16     1        4       
+I_CONSTANT           289        2                         16     1        5Error at line 23, col 5: Unexpected character '{'
+       
+SEMICOLON            59         ;                         16     1        6       
+IDENTIFIER           288        x                         21     1        1       
+ASSIGN               293        :=                        21     2        2       
+I_CONSTANT           289        100                       21     3        3       
+SEMICOLON            59         ;                         21     1        4       
+IDENTIFIER           288        Another                   23     7        1       
+IDENTIError at line 25, col 15: Unexpected character '}'
+FIER           288        multi                     24     5        1       
+MINUS                45         -                         24     1        2       
+IDENTIFIER           288        line                      24     4        3       
+IDENTIFIER           288        comment                   25     7        1       
+IDENTIFIER           288        y                         26     1        1       
+ASSIGN               293        :=                        26     2        2       
+I_CONSTANT           289        200                       26     3        3       
+SEMICOLON            59         ;                         26     1        4       
+IDENTIFIER           288        x                         28     1        1       
+ASSIGN               293        :=                        28     2        2       
+I_CONSTANT           289        1                         28     1        3       
+SEMICOLON            59         ;                         28     1        4       
+IDENTIFIER           288        y Error at line 35, col 5: Unexpected character '{'
+Error at line 35, col 27: Unexpected character '}'
+                        29     1        1       
+ASSIGN               293        :=                        29     2        2       
+I_CONSTANT           289        2                         29     1        3       
+SEMICOLON            59         ;                         29     1        4       
+IDENTIFIER           288        Comment                   35     7        1       
+IDENTIFIER           288        containing                35     10       2       
+END                  267        END                       37     3        1       
+======================================================================================
+
